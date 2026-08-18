@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Katalog Handy Talky — SABIL COM</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <style>
+    /* CSS Khusus Halaman Kategori HT */
+    .page-header-category {
+      padding: 10rem 0 2rem;
+      text-align: center;
+      background: linear-gradient(180deg, rgba(6, 182, 212, 0.05) 0%, transparent 100%);
+    }
+
+    .page-header-category .section-desc {
+      margin: 0 auto !important;
+      text-align: center !important;
+    }
+
+    /* ─── GRID ELEGAN 5 KOLOM MENYAMPING ─── */
+    .product-grid-detail {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 1.25rem;
+      padding: 3rem 0 7rem;
+    }
+
+    /* Mengubah Card detail menjadi link block yang bisa diklik seluruhnya */
+    .product-link-wrapper {
+      text-decoration: none;
+      color: inherit;
+      display: block;
+    }
+
+    .product-card-detail {
+      background: var(--bg-card);
+      border: 1px solid var(--border-dim);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      transition: var(--transition);
+    }
+
+    .product-link-wrapper:hover .product-card-detail {
+      border-color: var(--accent);
+      transform: translateY(-6px);
+      box-shadow: 0 12px 30px rgba(6, 182, 212, 0.15);
+    }
+
+    /* ─── PERBAIKAN WADAH GAMBAR (PAS & PROPORSIONAL) ─── */
+    .img-container-detail {
+      height: 220px; /* Tinggi ideal agar foto produk terlihat jelas */
+      background: var(--bg-card2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Memaksa foto produk asli cover penuh dengan rapi tanpa penyok */
+    .img-container-detail img {
+      width: 100% !important;
+      height: 100% !important;
+      object-fit: cover !important;
+    }
+
+    .category-emoji {
+      font-size: 4rem;
+    }
+
+    /* ─── BODI KONTEN MINIMALIS ─── */
+    .body-detail {
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .product-cat {
+      font-size: 0.85rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .product-name {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-top: 0.4rem;
+      margin-bottom: 2rem; /* Memberikan ruang kosong yang seimbang sebelum tombol */
+      line-height: 1.4;
+      color: var(--text);
+    }
+
+    /* Mengunci tombol di dasar paling bawah card */
+    .detail-badge {
+      font-size: 0.75rem;
+      color: var(--accent);
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+      margin-top: auto; 
+      padding-top: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+
+<header class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="../index.html" class="nav-logo">
+      <div class="logo-mark">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+          <rect width="28" height="28" rx="6" fill="#06B6D4"/>
+          <path d="M8 8h4v12H8zM12 12h4v8h-4zM16 10h4v10h-4z" fill="#0F172A"/>
+          <circle cx="22" cy="8" r="2" fill="#F59E0B"/>
+        </svg>
+      </div>
+      <span class="logo-text">SABIL <span class="logo-accent">COM</span></span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="../index.html#home" class="nav-link">Home</a>
+      <a href="../index.html#about" class="nav-link">About</a>
+      <a href="../index.html#products" class="nav-link active">Products</a>
+      <a href="../index.html#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="cart-btn" id="cartBtn" onclick="toggleCart()">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/>
+          <path d="M16 10a4 4 0 01-8 0"/>
+        </svg>
+        <span class="cart-badge" id="cartBadge">0</span>
+      </button>
+      <button class="hamburger" id="hamburger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<section class="page-header-category">
+  <div class="container">
+    <div class="section-badge">Katalog Perangkat</div>
+    <h1 class="section-title">Handy Talky <span class="text-accent">(HT) Selection</span></h1>
+    <p class="section-desc">Koleksi HT komunikasi premium berstandar industri and militer untuk koordinasi tanpa hambatan jarak.</p>
+  </div>
+</section>
+
+<section class="container">
+  <div class="product-grid-detail">
+
+    <a href="products/detail-product-ht.html" class="product-link-wrapper">
+      <div class="product-card-detail">
+        <div class="img-container-detail">
+          <img src="../assets/images/HT-MOTOROLA-XIR-P3688.jpeg" alt="Motorola Xir P3688 UHF 403Mhz" onerror="this.style.display='none'"/>
+        </div>
+        <div class="body-detail">
+          <div class="product-cat">Motorola</div>
+          <h3 class="product-name">Motorola Xir P3688 UHF</h3>
+          <div class="detail-badge">
+            Lihat Detail Spesifikasi 
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </div>
+      </div>
+    </a>
+
+    <a href="products/detail-pd505.html" class="product-link-wrapper">
+      <div class="product-card-detail">
+        <div class="img-container-detail">
+          <img src="../assets/images/pd505-placeholder.png" alt="Hytera PD505" onerror="this.style.display='none'"/>
+          <span class="category-emoji">📻</span>
+        </div>
+        <div class="body-detail">
+          <div class="product-cat">Hytera</div>
+          <h3 class="product-name">Hytera PD505 Digital</h3>
+          <div class="detail-badge">
+            Lihat Detail Spesifikasi 
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </div>
+      </div>
+    </a>
+
+    <a href="products/detail-uv5r.html" class="product-link-wrapper">
+      <div class="product-card-detail">
+        <div class="img-container-detail">
+          <img src="../assets/images/uv5r-placeholder.png" alt="Baofeng UV-5R Pro" onerror="this.style.display='none'"/>
+          <span class="category-emoji">🎙️</span>
+        </div>
+        <div class="body-detail">
+          <div class="product-cat">Baofeng</div>
+          <h3 class="product-name">Baofeng UV-5R Pro</h3>
+          <div class="detail-badge">
+            Lihat Detail Spesifikasi 
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </div>
+      </div>
+    </a>
+
+    <a href="products/detail-alinco.html" class="product-link-wrapper">
+      <div class="product-card-detail">
+        <div class="img-container-detail">
+          <span class="category-emoji">📡</span>
+        </div>
+        <div class="body-detail">
+          <div class="product-cat">Alinco</div>
+          <h3 class="product-name">Alinco DJ-W10 VHF</h3>
+          <div class="detail-badge">
+            Lihat Detail Spesifikasi 
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </div>
+      </div>
+    </a>
+
+    <a href="products/detail-kenwood.html" class="product-link-wrapper">
+      <div class="product-card-detail">
+        <div class="img-container-detail">
+          <span class="category-emoji">⚡</span>
+        </div>
+        <div class="body-detail">
+          <div class="product-cat">Kenwood</div>
+          <h3 class="product-name">Kenwood TH-K20A</h3>
+          <div class="detail-badge">
+            Lihat Detail Spesifikasi 
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </div>
+      </div>
+    </a>
+
+    <a href="products/detail-product-ht.html" class="product-link-wrapper">
+      <div class="product-card-detail">
+        <div class="img-container-detail">
+          <img src="../assets/images/HT-MOTOROLA-XIR-P3688.jpeg" alt="Motorola Xir P3688 UHF 403Mhz" onerror="this.style.display='none'"/>
+        </div>
+        <div class="body-detail">
+          <div class="product-cat">Motorola</div>
+          <h3 class="product-name">Motorola Xir P3688 UHF</h3>
+          <div class="detail-badge">
+            Lihat Detail Spesifikasi 
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </div>
+      </div>
+    </a>
+
+    <a href="products/detail-pd505.html" class="product-link-wrapper">
+      <div class="product-card-detail">
+        <div class="img-container-detail">
+          <img src="../assets/images/pd505-placeholder.png" alt="Hytera PD505" onerror="this.style.display='none'"/>
+          <span class="category-emoji">📻</span>
+        </div>
+        <div class="body-detail">
+          <div class="product-cat">Hytera</div>
+          <h3 class="product-name">Hytera PD505 Digital</h3>
+          <div class="detail-badge">
+            Lihat Detail Spesifikasi 
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </div>
+      </div>
+    </a>
+
+    <a href="products/detail-uv5r.html" class="product-link-wrapper">
+      <div class="product-card-detail">
+        <div class="img-container-detail">
+          <img src="../assets/images/uv5r-placeholder.png" alt="Baofeng UV-5R Pro" onerror="this.style.display='none'"/>
+          <span class="category-emoji">🎙️</span>
+        </div>
+        <div class="body-detail">
+          <div class="product-cat">Baofeng</div>
+          <h3 class="product-name">Baofeng UV-5R Pro</h3>
+          <div class="detail-badge">
+            Lihat Detail Spesifikasi 
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </div>
+      </div>
+    </a>
+
+    <a href="products/detail-alinco.html" class="product-link-wrapper">
+      <div class="product-card-detail">
+        <div class="img-container-detail">
+          <span class="category-emoji">📡</span>
+        </div>
+        <div class="body-detail">
+          <div class="product-cat">Alinco</div>
+          <h3 class="product-name">Alinco DJ-W10 VHF</h3>
+          <div class="detail-badge">
+            Lihat Detail Spesifikasi 
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </div>
+      </div>
+    </a>
+
+    <a href="products/detail-kenwood.html" class="product-link-wrapper">
+      <div class="product-card-detail">
+        <div class="img-container-detail">
+          <span class="category-emoji">⚡</span>
+        </div>
+        <div class="body-detail">
+          <div class="product-cat">Kenwood</div>
+          <h3 class="product-name">Kenwood TH-K20A</h3>
+          <div class="detail-badge">
+            Lihat Detail Spesifikasi 
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </div>
+      </div>
+    </a>
+
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-logo" style="margin-bottom:1rem">
+          <div class="logo-mark">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+              <rect width="28" height="28" rx="6" fill="#06B6D4"/>
+              <path d="M8 8h4v12H8zM12 12h4v8h-4zM16 10h4v10h-4z" fill="#0F172A"/>
+              <circle cx="22" cy="8" r="2" fill="#F59E0B"/>
+            </svg>
+          </div>
+          <span class="logo-text">SABIL <span class="logo-accent">COM</span></span>
+        </div>
+        <p class="footer-desc">Penyedia Handy Talky terpercaya untuk koordinasi event, proyek, and outdoor di seluruh Indonesia.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Navigasi</h4>
+        <ul>
+          <li><a href="../index.html#home">Home</a></li>
+          <li><a href="../index.html#about">Tentang Kami</a></li>
+          <li><a href="../index.html#products">Produk</a></li>
+          <li><a href="../index.html#contact">Kontak</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Kategori</h4>
+        <ul>
+          <li><a href="kategori-ht.html">HT Waterproof</a></li>
+          <li><a href="kategori-ht.html">HT Dual Band</a></li>
+          <li><a href="kategori-ht.html">HT Analog</a></li>
+          <li><a href="kategori-accessories.html">Aksesoris</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Layanan</h4>
+        <ul>
+          <li><a href="#">Sewa HT</a></li>
+          <li><a href="#">Servis & Reparasi</a></li>
+          <li><a href="#">Konsultasi Teknis</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 SABIL COM. All rights reserved.</span>
+      <span>Dibuat dengan ❤️ untuk komunitas komunikasi Indonesia</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/app.js"></script>
+</body>
+</html>
