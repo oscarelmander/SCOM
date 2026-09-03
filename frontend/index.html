@@ -1,436 +1,509 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>SABIL COM — Pusat Handy Talky Terpercaya</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
+
 <body>
 
-<!-- ═══════════════════════════ NAVBAR ═══════════════════════════ -->
-<header class="navbar" id="navbar">
-  <div class="nav-container">
-    <a href="#" class="nav-logo">
-      <div class="logo-mark">
-        <img src="assets/images/LOGONAVBAR.png" alt="Logo SABIL COM" width="28" height="28">
-      </div>
-      <span class="logo-text">SABIL <span class="logo-accent">COM</span></span>
-    </a>
+  <!-- ═══════════════════════════ NAVBAR ═══════════════════════════ -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <!-- <div class="logo-mark">
+          <img src="assets/images/LOGONAVBAR.png" alt="Logo SABIL COM" width="28" height="28">
+        </div> -->
+        <span class="logo-text">SABIL <span class="logo-accent">COM</span></span>
+      </a>
 
-    <nav class="nav-links" id="navLinks">
-      <a href="#home" class="nav-link active">Home</a>
-      <a href="#about" class="nav-link">About</a>
-      <a href="#products" class="nav-link">Products</a>
-      <a href="#contact" class="nav-link">Contact</a>
-    </nav>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#products" class="nav-link">Products</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
 
-    <div class="nav-actions">
-      <button class="cart-btn" id="cartBtn" onclick="toggleCart()">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/>
-          <path d="M16 10a4 4 0 01-8 0"/>
-        </svg>
-        <span class="cart-badge" id="cartBadge">0</span>
-      </button>
-      <button class="hamburger" id="hamburger" onclick="toggleMenu()">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </div>
-</header>
-
-<!-- ═══════════════════════════ HERO ═══════════════════════════ -->
-<section class="hero" id="home">
-  <div class="hero-bg-grid"></div>
-  <div class="hero-glow"></div>
-  <div class="hero-container">
-    <div class="hero-content">
-      <div class="hero-badge">
-        <span class="badge-dot"></span>
-        Distributor Resmi · Garansi Terpercaya
-      </div>
-      <h1 class="hero-title">
-        Komunikasi Tanpa<br />
-        <span class="title-gradient">Batas Jarak</span>
-      </h1>
-      <p class="hero-desc">
-        SABIL COM menghadirkan Handy Talky premium untuk koordinasi event, proyek lapangan,
-        dan petualangan outdoor. Kualitas industri, harga terbaik.
-      </p>
-      <div class="hero-cta">
-        <a href="#products" class="btn-primary btn-lg">
-          Lihat Produk
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-            <path d="M5 12h14M12 5l7 7-7 7"/>
+      <div class="nav-actions">
+        <button class="cart-btn" id="cartBtn" onclick="toggleCart()">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" />
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <path d="M16 10a4 4 0 01-8 0" />
           </svg>
-        </a>
-        <a href="#contact" class="btn-ghost btn-lg">Hubungi Kami</a>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+        <button class="hamburger" id="hamburger" onclick="toggleMenu()">
+          <span></span><span></span><span></span>
+        </button>
       </div>
-      <div class="hero-stats">
-        <div class="stat-item">
-          <span class="stat-num">500+</span>
-          <span class="stat-label">Produk Terjual</span>
+    </div>
+  </header>
+
+  <!-- ═══════════════════════════ HERO ═══════════════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-glow"></div>
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Distributor Resmi · Garansi Terpercaya
         </div>
-        <div class="stat-divider"></div>
-        <div class="stat-item">
-          <span class="stat-num">12+</span>
-          <span class="stat-label">Merek Premium</span>
+        <h1 class="hero-title">
+          Komunikasi Tanpa<br />
+          <span class="title-gradient">Batas Jarak</span>
+        </h1>
+        <p class="hero-desc">
+          SABIL COM menghadirkan Handy Talky premium untuk koordinasi event, proyek lapangan,
+          dan petualangan outdoor. Kualitas industri, harga terbaik.
+        </p>
+        <div class="hero-cta">
+          <a href="#products" class="btn-primary btn-lg">
+            Lihat Produk
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </a>
+          <a href="#contact" class="btn-ghost btn-lg">Hubungi Kami</a>
         </div>
-        <div class="stat-divider"></div>
-        <div class="stat-item">
-          <span class="stat-num">98%</span>
-          <span class="stat-label">Kepuasan Pelanggan</span>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-num">500+</span>
+            <span class="stat-label">Produk Terjual</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num">12+</span>
+            <span class="stat-label">Merek Premium</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num">98%</span>
+            <span class="stat-label">Kepuasan Pelanggan</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-device-card main-card">
+          <div class="device-icon">📡</div>
+          <div class="device-info">
+            <span class="device-name">Motorola XT Series</span>
+            <span class="device-status">
+              <span class="status-dot"></span> Stok Tersedia
+            </span>
+          </div>
+          <div class="device-price">Rp 2.450.000</div>
+        </div>
+        <div class="hero-device-card secondary-card">
+          <div class="device-icon">🔋</div>
+          <div class="device-info">
+            <span class="device-name">Baterai 3800mAh</span>
+            <span class="device-range">Range 10 km</span>
+          </div>
+        </div>
+        <div class="hero-device-card tertiary-card">
+          <div class="device-icon">🌊</div>
+          <div class="device-info">
+            <span class="device-name">IP67 Waterproof</span>
+            <span class="device-range">Military Grade</span>
+          </div>
+        </div>
+        <div class="hero-ht-visual">
+          <div class="ht-body">
+            <div class="ht-antenna"></div>
+            <div class="ht-screen">
+              <div class="screen-line"></div>
+              <div class="screen-line short"></div>
+              <div class="screen-wave">
+                <svg viewBox="0 0 80 30" fill="none">
+                  <path d="M0 15 Q10 5 20 15 Q30 25 40 15 Q50 5 60 15 Q70 25 80 15" stroke="#06B6D4" stroke-width="2"
+                    fill="none" class="wave-path" />
+                </svg>
+              </div>
+            </div>
+            <div class="ht-buttons">
+              <div class="ht-btn"></div>
+              <div class="ht-btn active"></div>
+              <div class="ht-btn"></div>
+            </div>
+            <div class="ht-speaker"></div>
+            <div class="ht-ptt">PTT</div>
+          </div>
+        </div>
+        <div class="signal-rings">
+          <div class="ring ring-1"></div>
+          <div class="ring ring-2"></div>
+          <div class="ring ring-3"></div>
         </div>
       </div>
     </div>
-    <div class="hero-visual">
-      <div class="hero-device-card main-card">
-        <div class="device-icon">📡</div>
-        <div class="device-info">
-          <span class="device-name">Motorola XT Series</span>
-          <span class="device-status">
-            <span class="status-dot"></span> Stok Tersedia
-          </span>
+    <div class="hero-scroll-hint">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-content">
+          <div class="section-badge">Tentang Kami</div>
+          <h2 class="section-title">Mitra Komunikasi<br /><span class="text-accent">Andalan Anda</span></h2>
+          <p class="about-text">
+            SABIL COM berdiri sebagai penyedia Handy Talky terpercaya dengan pengalaman bertahun-tahun melayani berbagai
+            kebutuhan komunikasi — mulai dari koordinasi event pernikahan dan konser, proyek konstruksi dan tambang,
+            hingga ekspedisi outdoor dan kegiatan SAR.
+          </p>
+          <p class="about-text">
+            Kami menyediakan produk original bergaransi resmi dari merek-merek ternama dunia dengan layanan purna jual
+            dan konsultasi teknis yang siap membantu Anda memilih perangkat yang tepat.
+          </p>
+          <div class="about-features">
+            <div class="feature-chip">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#06B6D4" stroke-width="2.5">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              Produk 100% Original
+            </div>
+            <div class="feature-chip">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#06B6D4" stroke-width="2.5">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              Garansi Resmi 1-2 Tahun
+            </div>
+            <div class="feature-chip">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#06B6D4" stroke-width="2.5">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              Pengiriman Seluruh Indonesia
+            </div>
+            <div class="feature-chip">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#06B6D4" stroke-width="2.5">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              Layanan Konsultasi Gratis
+            </div>
+          </div>
         </div>
-        <div class="device-price">Rp 2.450.000</div>
-      </div>
-      <div class="hero-device-card secondary-card">
-        <div class="device-icon">🔋</div>
-        <div class="device-info">
-          <span class="device-name">Baterai 3800mAh</span>
-          <span class="device-range">Range 10 km</span>
+        <div class="about-cards">
+          <div class="about-card card-highlight">
+            <div class="card-icon">🏆</div>
+            <h3>Distributor Resmi</h3>
+            <p>Partner resmi Motorola, Kenwood, Hytera, Icom, dan Baofeng di Indonesia.</p>
+          </div>
+          <div class="about-card">
+            <div class="card-icon">🔧</div>
+            <h3>Servis & Reparasi</h3>
+            <p>Bengkel resmi dengan teknisi bersertifikat untuk semua jenis HT dan aksesori.</p>
+          </div>
+          <div class="about-card">
+            <div class="card-icon">📦</div>
+            <h3>Sewa Perangkat</h3>
+            <p>Solusi sewa HT untuk event, produksi film, dan proyek jangka pendek.</p>
+          </div>
+          <div class="about-card card-highlight-2">
+            <div class="card-icon">💬</div>
+            <h3>Konsultasi 24/7</h3>
+            <p>Tim ahli kami siap membantu melalui WhatsApp kapan saja Anda butuhkan.</p>
+          </div>
         </div>
       </div>
-      <div class="hero-device-card tertiary-card">
-        <div class="device-icon">🌊</div>
-        <div class="device-info">
-          <span class="device-name">IP67 Waterproof</span>
-          <span class="device-range">Military Grade</span>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ PRODUCTS ═══════════════════════════ -->
+  <section class="products" id="products">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">Kategori Produk</div>
+        <h2 class="section-title">Solusi Komunikasi <span class="text-accent">SABIL COM</span></h2>
+        <p class="section-desc">Pilih kategori perangkat di bawah ini untuk melihat koleksi lengkap kami.</p>
+      </div>
+
+      <div class="product-grid-kategori">
+
+        <a href="pages/kategori-ht.html" class="category-card"
+          style="text-align: center !important; display: flex !important; flex-direction: column !important; text-decoration: none !important;">
+          <div class="category-image-placeholder"
+            style="display: flex !important; justify-content: center !important; align-items: center !important; height: 180px !important; width: 100% !important; background: #1e293b !important; padding: 1.5rem !important; box-sizing: border-box !important; overflow: hidden !important;">
+            <img src="assets/images/motorola-seeklogo.png" alt="Motorola Logo"
+              style="max-height: 100% !important; max-width: 100% !important; width: auto !important; height: auto !important; object-fit: contain !important; display: block !important; filter: invert(1) brightness(2) !important;" />
+          </div>
+          <div class="category-info"
+            style="display: flex !important; flex-direction: column !important; align-items: center !important; text-align: center !important; padding: 1.5rem !important; flex-grow: 1 !important;">
+            <h3 class="category-brand" style="margin-top: 0.5rem !important; margin-bottom: 0px !important;">Handy Talky
+            </h3>
+            <p class="category-desc"
+              style="font-size: 0.88rem !important; color: #94a3b8 !important; line-height: 1.6 !important; margin: 0 !important;">
+              Motorola, Baofeng, Icom.</p>
+          </div>
+        </a>
+
+        <a href="pages/kategori-ht.html" class="category-card"
+          style="text-align: center !important; display: flex !important; flex-direction: column !important; text-decoration: none !important;">
+          <div class="category-image-placeholder"
+            style="display: flex !important; justify-content: center !important; align-items: center !important; height: 180px !important; width: 100% !important; background: #1e293b !important; padding: 1.5rem !important; box-sizing: border-box !important; overflow: hidden !important;">
+            <img src="assets/images/alinco-seeklogo.png" alt="Alinco Logo"
+              style="max-height: 100% !important; max-width: 100% !important; width: auto !important; height: auto !important; object-fit: contain !important; display: block !important;" />
+          </div>
+          <div class="category-info"
+            style="display: flex !important; flex-direction: column !important; align-items: center !important; text-align: center !important; padding: 1.5rem !important; flex-grow: 1 !important;">
+            <h3 class="category-brand" style="margin-top: 0.5rem !important; margin-bottom: 0px !important;">Radio Rig
+            </h3>
+            <p class="category-desc"
+              style="font-size: 0.88rem !important; color: #94a3b8 !important; line-height: 1.6 !important; margin: 0 !important;">
+              Perangkat komunikasi jarak jauh.</p>
+          </div>
+        </a>
+
+        <a href="pages/kategori-ht.html" class="category-card"
+          style="text-align: center !important; display: flex !important; flex-direction: column !important; text-decoration: none !important;">
+          <div class="category-image-placeholder"
+            style="display: flex !important; justify-content: center !important; align-items: center !important; height: 180px !important; width: 100% !important; background: #1e293b !important; padding: 1.5rem !important; box-sizing: border-box !important; overflow: hidden !important;">
+            <img src="assets/images/maldol.jpg" alt="Maldol Logo"
+              style="max-height: 100% !important; max-width: 100% !important; width: auto !important; height: auto !important; object-fit: contain !important; display: block !important;" />
+          </div>
+          <div class="category-info"
+            style="display: flex !important; flex-direction: column !important; align-items: center !important; text-align: center !important; padding: 1.5rem !important; flex-grow: 1 !important;">
+            <h3 class="category-brand" style="margin-top: 0.5rem !important; margin-bottom: 0px !important;">Power
+              Supply</h3>
+            <p class="category-desc"
+              style="font-size: 0.88rem !important; color: #94a3b8 !important; line-height: 1.6 !important; margin: 0 !important;">
+              Indoor & Outdoor.</p>
+          </div>
+        </a>
+
+        <a href="pages/kategori-ht.html" class="category-card"
+          style="text-align: center !important; display: flex !important; flex-direction: column !important; text-decoration: none !important;">
+          <div class="category-image-placeholder"
+            style="display: flex !important; justify-content: center !important; align-items: center !important; height: 180px !important; width: 100% !important; background: #1e293b !important; padding: 1.5rem !important; box-sizing: border-box !important; overflow: hidden !important;">
+            <img src="assets/images/diamondantenna.png" alt="Diamond Logo"
+              style="max-height: 100% !important; max-width: 100% !important; width: auto !important; height: auto !important; object-fit: contain !important; display: block !important; filter: invert(1) brightness(2) !important;" />
+          </div>
+          <div class="category-info"
+            style="display: flex !important; flex-direction: column !important; align-items: center !important; text-align: center !important; padding: 1.5rem !important; flex-grow: 1 !important;">
+            <h3 class="category-brand" style="margin-top: 0.5rem !important; margin-bottom: 0px !important;">Accessories
+            </h3>
+            <p class="category-desc"
+              style="font-size: 0.88rem !important; color: #94a3b8 !important; line-height: 1.6 !important; margin: 0 !important;">
+              Aksesori untuk perangkat komunikasi jarak jauh.</p>
+          </div>
+        </a>
+
+      </div>
+
+    </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ CONTACT ═══════════════════════════ -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">Hubungi Kami</div>
+        <h2 class="section-title">Kami Siap <span class="text-accent">Membantu</span></h2>
+        <p class="section-desc">Konsultasikan kebutuhan HT Anda dengan tim ahli kami. Respon cepat dijamin!</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-form-wrap">
+
+          <form class="contact-form" id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+
+            <input type="hidden" name="access_key" value="56a5f6f4-7fc3-485b-942f-aef7f9115ec4" />
+
+            <div class="form-group">
+              <label>Nama Lengkap</label>
+              <input type="text" name="Nama" placeholder="Masukkan nama Anda" required />
+            </div>
+
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" name="Email" placeholder="email@contoh.com" required />
+            </div>
+
+            <div class="form-group">
+              <label>Subjek</label>
+              <select name="Subjek" required>
+                <option value="">Pilih Subjek</option>
+                <option value="Konsultasi Produk">Konsultasi Produk</option>
+                <option value="Pemesanan">Pemesanan</option>
+                <option value="Layanan Purna Jual">Layanan Purna Jual</option>
+                <option value="Sewa Perangkat">Sewa Perangkat</option>
+                <option value="Lainnya">Lainnya</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label>Pesan</label>
+              <textarea name="Pesan" placeholder="Tulis pesan Anda di sini..." rows="4" required></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary btn-full">
+              Kirim Pesan
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <line x1="22" y1="2" x2="11" y2="13" />
+                <polygon points="22 2 15 22 11 13 2 9 22 2" />
+              </svg>
+            </button>
+          </form>
+
+        </div>
+        <div class="contact-info-wrap">
+          <div class="info-cards">
+            <a href="https://wa.me/6281234567890" class="info-card" target="_blank">
+              <div class="info-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+                </svg>
+              </div>
+              <div class="info-text">
+                <span class="info-label">WhatsApp</span>
+                <span class="info-value">+62 85162767606</span>
+              </div>
+            </a>
+            <div class="info-card">
+              <div class="info-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
+              </div>
+              <div class="info-text">
+                <span class="info-label">Email</span>
+                <span class="info-value">info@sabilcom.id</span>
+              </div>
+            </div>
+            <div class="info-card">
+              <div class="info-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </div>
+              <div class="info-text">
+                <span class="info-label">Alamat Toko</span>
+                <span class="info-value">Jl. Budi Mulya RT 11 RW 10, Pademangan Barat, Jakarta Utara, 14420</span>
+              </div>
+            </div>
+            <div class="info-card">
+              <div class="info-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10" />
+                  <polyline points="12 6 12 12 16 14" />
+                </svg>
+              </div>
+              <div class="info-text">
+                <span class="info-label">Jam Operasional</span>
+                <span class="info-value">Senin–Sabtu: 08.00–17.00 WIB</span>
+              </div>
+            </div>
+          </div>
+          <div class="map-box">
+            <div class="map-label">Lokasi Toko</div>
+            <div class="map-wrap">
+              <iframe title="Peta Lokasi SABIL COM"
+                src="https://www.google.com/maps?q=-6.1337995456191905,106.84100899076113&hl=id&z=18&output=embed"
+                width="100%" height="240" style="border:0; display:block;" allowfullscreen loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+          </div>
         </div>
       </div>
-      <div class="hero-ht-visual">
-        <div class="ht-body">
-          <div class="ht-antenna"></div>
-          <div class="ht-screen">
-            <div class="screen-line"></div>
-            <div class="screen-line short"></div>
-            <div class="screen-wave">
-              <svg viewBox="0 0 80 30" fill="none">
-                <path d="M0 15 Q10 5 20 15 Q30 25 40 15 Q50 5 60 15 Q70 25 80 15" stroke="#06B6D4" stroke-width="2" fill="none" class="wave-path"/>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo" style="margin-bottom:1rem">
+            <div class="logo-mark">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                <rect width="28" height="28" rx="6" fill="#06B6D4" />
+                <path d="M8 8h4v12H8zM12 12h4v8h-4zM16 10h4v10h-4z" fill="#0F172A" />
+                <circle cx="22" cy="8" r="2" fill="#F59E0B" />
               </svg>
             </div>
+            <span class="logo-text">SABIL <span class="logo-accent">COM</span></span>
           </div>
-          <div class="ht-buttons">
-            <div class="ht-btn"></div>
-            <div class="ht-btn active"></div>
-            <div class="ht-btn"></div>
-          </div>
-          <div class="ht-speaker"></div>
-          <div class="ht-ptt">PTT</div>
-        </div>
-      </div>
-      <div class="signal-rings">
-        <div class="ring ring-1"></div>
-        <div class="ring ring-2"></div>
-        <div class="ring ring-3"></div>
-      </div>
-    </div>
-  </div>
-  <div class="hero-scroll-hint">
-    <div class="scroll-line"></div>
-    <span>Scroll</span>
-  </div>
-</section>
-
-<!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
-<section class="about" id="about">
-  <div class="container">
-    <div class="about-grid">
-      <div class="about-content">
-        <div class="section-badge">Tentang Kami</div>
-        <h2 class="section-title">Mitra Komunikasi<br/><span class="text-accent">Andalan Anda</span></h2>
-        <p class="about-text">
-          SABIL COM berdiri sebagai penyedia Handy Talky terpercaya dengan pengalaman bertahun-tahun melayani berbagai kebutuhan komunikasi — mulai dari koordinasi event pernikahan dan konser, proyek konstruksi dan tambang, hingga ekspedisi outdoor dan kegiatan SAR.
-        </p>
-        <p class="about-text">
-          Kami menyediakan produk original bergaransi resmi dari merek-merek ternama dunia dengan layanan purna jual dan konsultasi teknis yang siap membantu Anda memilih perangkat yang tepat.
-        </p>
-        <div class="about-features">
-          <div class="feature-chip">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#06B6D4" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-            Produk 100% Original
-          </div>
-          <div class="feature-chip">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#06B6D4" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-            Garansi Resmi 1-2 Tahun
-          </div>
-          <div class="feature-chip">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#06B6D4" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-            Pengiriman Seluruh Indonesia
-          </div>
-          <div class="feature-chip">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#06B6D4" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-            Layanan Konsultasi Gratis
+          <p class="footer-desc">Penyedia Handy Talky terpercaya untuk koordinasi event, proyek, and outdoor di seluruh
+            Indonesia.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" title="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+              </svg>
+            </a>
+            <a href="#" class="social-link" title="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" />
+              </svg>
+            </a>
+            <a href="#" class="social-link" title="YouTube">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 11.75a29 29 0 00.46 5.33A2.78 2.78 0 003.41 19.1C5.12 19.56 12 19.56 12 19.56s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.95 29 29 0 00.46-5.25 29 29 0 00-.46-5.43z" />
+                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" />
+              </svg>
+            </a>
+            <a href="https://wa.me/6281234567890" class="social-link" title="WhatsApp">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+              </svg>
+            </a>
           </div>
         </div>
-      </div>
-      <div class="about-cards">
-        <div class="about-card card-highlight">
-          <div class="card-icon">🏆</div>
-          <h3>Distributor Resmi</h3>
-          <p>Partner resmi Motorola, Kenwood, Hytera, Icom, dan Baofeng di Indonesia.</p>
+        <div class="footer-links">
+          <h4>Navigasi</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">Tentang Kami</a></li>
+            <li><a href="#products">Produk</a></li>
+            <li><a href="#contact">Kontak</a></li>
+          </ul>
         </div>
-        <div class="about-card">
-          <div class="card-icon">🔧</div>
-          <h3>Servis & Reparasi</h3>
-          <p>Bengkel resmi dengan teknisi bersertifikat untuk semua jenis HT dan aksesori.</p>
+        <div class="footer-links">
+          <h4>Kategori</h4>
+          <ul>
+            <li><a href="#products">HT Waterproof</a></li>
+            <li><a href="#products">HT Dual Band</a></li>
+            <li><a href="#products">HT Analog</a></li>
+            <li><a href="#products">Aksesoris</a></li>
+          </ul>
         </div>
-        <div class="about-card">
-          <div class="card-icon">📦</div>
-          <h3>Sewa Perangkat</h3>
-          <p>Solusi sewa HT untuk event, produksi film, dan proyek jangka pendek.</p>
-        </div>
-        <div class="about-card card-highlight-2">
-          <div class="card-icon">💬</div>
-          <h3>Konsultasi 24/7</h3>
-          <p>Tim ahli kami siap membantu melalui WhatsApp kapan saja Anda butuhkan.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════ PRODUCTS ═══════════════════════════ -->
-<section class="products" id="products">
-  <div class="container">
-    <div class="section-header">
-      <div class="section-badge">Kategori Produk</div>
-      <h2 class="section-title">Solusi Komunikasi <span class="text-accent">SABIL COM</span></h2>
-      <p class="section-desc">Pilih kategori perangkat di bawah ini untuk melihat koleksi lengkap kami.</p>
-    </div>
-
-    <div class="product-grid-kategori">
-      
-  <a href="pages/kategori-ht.html" class="category-card" style="text-align: center !important; display: flex !important; flex-direction: column !important; text-decoration: none !important;">
-    <div class="category-image-placeholder" style="display: flex !important; justify-content: center !important; align-items: center !important; height: 180px !important; width: 100% !important; background: #1e293b !important; padding: 1.5rem !important; box-sizing: border-box !important; overflow: hidden !important;">
-      <img src="assets/images/motorola-seeklogo.png" alt="Motorola Logo" style="max-height: 100% !important; max-width: 100% !important; width: auto !important; height: auto !important; object-fit: contain !important; display: block !important; filter: invert(1) brightness(2) !important;" />
-    </div>
-    <div class="category-info" style="display: flex !important; flex-direction: column !important; align-items: center !important; text-align: center !important; padding: 1.5rem !important; flex-grow: 1 !important;">
-      <h3 class="category-brand" style="margin-top: 0.5rem !important; margin-bottom: 0px !important;">Handy Talky</h3>
-      <p class="category-desc" style="font-size: 0.88rem !important; color: #94a3b8 !important; line-height: 1.6 !important; margin: 0 !important;">Motorola, Baofeng, Icom.</p>
-    </div>
-  </a>
-
-  <a href="pages/kategori-ht.html" class="category-card" style="text-align: center !important; display: flex !important; flex-direction: column !important; text-decoration: none !important;">
-    <div class="category-image-placeholder" style="display: flex !important; justify-content: center !important; align-items: center !important; height: 180px !important; width: 100% !important; background: #1e293b !important; padding: 1.5rem !important; box-sizing: border-box !important; overflow: hidden !important;">
-      <img src="assets/images/alinco-seeklogo.png" alt="Alinco Logo" style="max-height: 100% !important; max-width: 100% !important; width: auto !important; height: auto !important; object-fit: contain !important; display: block !important;" />
-    </div>
-    <div class="category-info" style="display: flex !important; flex-direction: column !important; align-items: center !important; text-align: center !important; padding: 1.5rem !important; flex-grow: 1 !important;">
-      <h3 class="category-brand" style="margin-top: 0.5rem !important; margin-bottom: 0px !important;">Radio Rig</h3>
-      <p class="category-desc" style="font-size: 0.88rem !important; color: #94a3b8 !important; line-height: 1.6 !important; margin: 0 !important;">Perangkat komunikasi jarak jauh.</p>
-    </div>
-  </a>
-
-  <a href="pages/kategori-ht.html" class="category-card" style="text-align: center !important; display: flex !important; flex-direction: column !important; text-decoration: none !important;">
-    <div class="category-image-placeholder" style="display: flex !important; justify-content: center !important; align-items: center !important; height: 180px !important; width: 100% !important; background: #1e293b !important; padding: 1.5rem !important; box-sizing: border-box !important; overflow: hidden !important;">
-      <img src="assets/images/maldol.jpg" alt="Maldol Logo" style="max-height: 100% !important; max-width: 100% !important; width: auto !important; height: auto !important; object-fit: contain !important; display: block !important;" />
-    </div>
-    <div class="category-info" style="display: flex !important; flex-direction: column !important; align-items: center !important; text-align: center !important; padding: 1.5rem !important; flex-grow: 1 !important;">
-      <h3 class="category-brand" style="margin-top: 0.5rem !important; margin-bottom: 0px !important;">Power Supply</h3>
-      <p class="category-desc" style="font-size: 0.88rem !important; color: #94a3b8 !important; line-height: 1.6 !important; margin: 0 !important;">Indoor & Outdoor.</p>
-    </div>
-  </a>
-
-  <a href="pages/kategori-ht.html" class="category-card" style="text-align: center !important; display: flex !important; flex-direction: column !important; text-decoration: none !important;">
-    <div class="category-image-placeholder" style="display: flex !important; justify-content: center !important; align-items: center !important; height: 180px !important; width: 100% !important; background: #1e293b !important; padding: 1.5rem !important; box-sizing: border-box !important; overflow: hidden !important;">
-      <img src="assets/images/diamondantenna.png" alt="Diamond Logo" style="max-height: 100% !important; max-width: 100% !important; width: auto !important; height: auto !important; object-fit: contain !important; display: block !important; filter: invert(1) brightness(2) !important;" />
-    </div>
-    <div class="category-info" style="display: flex !important; flex-direction: column !important; align-items: center !important; text-align: center !important; padding: 1.5rem !important; flex-grow: 1 !important;">
-      <h3 class="category-brand" style="margin-top: 0.5rem !important; margin-bottom: 0px !important;">Accessories</h3>
-      <p class="category-desc" style="font-size: 0.88rem !important; color: #94a3b8 !important; line-height: 1.6 !important; margin: 0 !important;">Aksesori untuk perangkat komunikasi jarak jauh.</p>
-    </div>
-  </a>
-
-</div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════ CONTACT ═══════════════════════════ -->
-<section class="contact" id="contact">
-  <div class="container">
-    <div class="section-header">
-      <div class="section-badge">Hubungi Kami</div>
-      <h2 class="section-title">Kami Siap <span class="text-accent">Membantu</span></h2>
-      <p class="section-desc">Konsultasikan kebutuhan HT Anda dengan tim ahli kami. Respon cepat dijamin!</p>
-    </div>
-    <div class="contact-grid">
-      <div class="contact-form-wrap">
-        
-        <form class="contact-form" id="contactForm" action="https://api.web3forms.com/submit" method="POST">
-          
-          <input type="hidden" name="access_key" value="56a5f6f4-7fc3-485b-942f-aef7f9115ec4" />
-          
-          <div class="form-group">
-            <label>Nama Lengkap</label>
-            <input type="text" name="Nama" placeholder="Masukkan nama Anda" required />
-          </div>
-          
-          <div class="form-group">
-            <label>Email</label>
-            <input type="email" name="Email" placeholder="email@contoh.com" required />
-          </div>
-          
-          <div class="form-group">
-            <label>Subjek</label>
-            <select name="Subjek" required>
-              <option value="">Pilih Subjek</option>
-              <option value="Konsultasi Produk">Konsultasi Produk</option>
-              <option value="Pemesanan">Pemesanan</option>
-              <option value="Layanan Purna Jual">Layanan Purna Jual</option>
-              <option value="Sewa Perangkat">Sewa Perangkat</option>
-              <option value="Lainnya">Lainnya</option>
-            </select>
-          </div>
-          
-          <div class="form-group">
-            <label>Pesan</label>
-            <textarea name="Pesan" placeholder="Tulis pesan Anda di sini..." rows="4" required></textarea>
-          </div>
-          
-          <button type="submit" class="btn-primary btn-full">
-            Kirim Pesan
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-              <line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>
-            </svg>
-          </button>
-        </form>
-        
-      </div>
-      <div class="contact-info-wrap">
-        <div class="info-cards">
-          <a href="https://wa.me/6281234567890" class="info-card" target="_blank">
-            <div class="info-icon">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
-            </div>
-            <div class="info-text">
-              <span class="info-label">WhatsApp</span>
-              <span class="info-value">+62 85162767606</span>
-            </div>
-          </a>
-          <div class="info-card">
-            <div class="info-icon">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-            </div>
-            <div class="info-text">
-              <span class="info-label">Email</span>
-              <span class="info-value">info@sabilcom.id</span>
-            </div>
-          </div>
-          <div class="info-card">
-            <div class="info-icon">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            </div>
-            <div class="info-text">
-              <span class="info-label">Alamat Toko</span>
-              <span class="info-value">Jl. Budi Mulya RT 11 RW 10, Pademangan Barat, Jakarta Utara, 14420</span>
-            </div>
-          </div>
-          <div class="info-card">
-            <div class="info-icon">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-            </div>
-            <div class="info-text">
-              <span class="info-label">Jam Operasional</span>
-              <span class="info-value">Senin–Sabtu: 08.00–17.00 WIB</span>
-            </div>
-          </div>
-        </div>
-        <div class="map-wrap">
-          <div class="map-label">Lokasi Toko</div>
-          <iframe
-            src="https://www.google.com/maps?q=-6.1337995456191905,106.84100899076113&hl=id&z=18&output=embed"
-            width="100%" height="240" style="border:0;border-radius:12px;" allowfullscreen loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade">
-          </iframe>
+        <div class="footer-links">
+          <h4>Layanan</h4>
+          <ul>
+            <li><a href="#">Sewa HT</a></li>
+            <li><a href="#">Servis & Reparasi</a></li>
+            <li><a href="#">Konsultasi Teknis</a></li>
+            <li><a href="#">Program Reseller</a></li>
+          </ul>
         </div>
       </div>
+      <div class="footer-bottom">
+        <span>© 2026 SABIL COM. All rights reserved.</span>
+      </div>
     </div>
-  </div>
-</section>
+  </footer>
 
-<!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
-<footer class="footer">
-  <div class="container">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <div class="nav-logo" style="margin-bottom:1rem">
-          <div class="logo-mark">
-            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
-              <rect width="28" height="28" rx="6" fill="#06B6D4"/>
-              <path d="M8 8h4v12H8zM12 12h4v8h-4zM16 10h4v10h-4z" fill="#0F172A"/>
-              <circle cx="22" cy="8" r="2" fill="#F59E0B"/>
-            </svg>
-          </div>
-          <span class="logo-text">SABIL <span class="logo-accent">COM</span></span>
-        </div>
-        <p class="footer-desc">Penyedia Handy Talky terpercaya untuk koordinasi event, proyek, and outdoor di seluruh Indonesia.</p>
-        <div class="social-links">
-          <a href="#" class="social-link" title="Instagram">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-          </a>
-          <a href="#" class="social-link" title="Facebook">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
-          </a>
-          <a href="#" class="social-link" title="YouTube">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 11.75a29 29 0 00.46 5.33A2.78 2.78 0 003.41 19.1C5.12 19.56 12 19.56 12 19.56s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.95 29 29 0 00.46-5.25 29 29 0 00-.46-5.43z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
-          </a>
-          <a href="https://wa.me/6281234567890" class="social-link" title="WhatsApp">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
-          </a>
-        </div>
-      </div>
-      <div class="footer-links">
-        <h4>Navigasi</h4>
-        <ul>
-          <li><a href="#home">Home</a></li>
-          <li><a href="#about">Tentang Kami</a></li>
-          <li><a href="#products">Produk</a></li>
-          <li><a href="#contact">Kontak</a></li>
-        </ul>
-      </div>
-      <div class="footer-links">
-        <h4>Kategori</h4>
-        <ul>
-          <li><a href="#products">HT Waterproof</a></li>
-          <li><a href="#products">HT Dual Band</a></li>
-          <li><a href="#products">HT Analog</a></li>
-          <li><a href="#products">Aksesoris</a></li>
-        </ul>
-      </div>
-      <div class="footer-links">
-        <h4>Layanan</h4>
-        <ul>
-          <li><a href="#">Sewa HT</a></li>
-          <li><a href="#">Servis & Reparasi</a></li>
-          <li><a href="#">Konsultasi Teknis</a></li>
-          <li><a href="#">Program Reseller</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>© 2026 SABIL COM. All rights reserved.</span>
-      <span>Dibuat dengan ❤️ untuk komunitas komunikasi Indonesia</span>
-    </div>
-  </div>
-</footer>
-
-<!-- ═══════════════════════════ CART SIDEBAR ═══════════════════════════ -->
-<!-- <div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+  <!-- ═══════════════════════════ CART SIDEBAR ═══════════════════════════ -->
+  <!-- <div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
 <aside class="cart-sidebar" id="cartSidebar">
   <div class="cart-header">
     <h3>Keranjang Belanja</h3>
@@ -452,9 +525,10 @@
   </div>
 </aside> -->
 
-<!-- Toast Notification -->
-<div class="toast" id="toast"></div>
+  <!-- Toast Notification -->
+  <div class="toast" id="toast"></div>
 
-<script src="js/app.js"></script>
+  <script src="js/app.js"></script>
 </body>
+
 </html>
